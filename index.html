@@ -115,21 +115,25 @@ a:hover {
 </style>
 
 
+
+
+
 <style id="brasil-city-final">
-body {
-    background: #080808 !important;
+html, body {
+    background: #050505 !important;
     color: #fff !important;
+}
+
+body {
+    background-image: none !important;
 }
 
 header {
     background: #050505 !important;
-    height: auto !important;
-    padding: 18px 5% !important;
+    border-bottom: 2px solid #e50920 !important;
     display: flex !important;
     flex-direction: column !important;
-    justify-content: center !important;
-    gap: 14px !important;
-    border-bottom: 2px solid #e50920 !important;
+    align-items: center !important;
 }
 
 header .logo {
@@ -137,18 +141,19 @@ header .logo {
 }
 
 header nav {
-    display: flex !important;
     justify-content: center !important;
-    gap: 25px !important;
-    flex-wrap: wrap !important;
+}
+
+.hero, main, .content {
+    background: #050505 !important;
+    background-image: none !important;
 }
 
 .hero {
-    background: #080808 !important;
+    padding-top: 65px !important;
 }
 
 .hero .content {
-    width: 100% !important;
     max-width: 900px !important;
     margin: auto !important;
     text-align: center !important;
@@ -156,33 +161,39 @@ header nav {
 
 .logo-brasil-city {
     display: block !important;
-    width: min(88%, 520px) !important;
+    width: min(90%, 520px) !important;
     height: auto !important;
-    margin: 0 auto 28px !important;
+    margin: 0 auto 35px !important;
     object-fit: contain !important;
     background: transparent !important;
-    border: 0 !important;
+    border: none !important;
     border-radius: 0 !important;
     box-shadow: none !important;
 }
 
-.hero .tag {
-    color: #e50920 !important;
-}
-
+.hero .tag,
 .hero h1 span {
     color: #e50920 !important;
 }
 
-.card {
+.btn.primary {
+    background: #e50920 !important;
+    color: white !important;
+}
+
+.btn.secondary {
     background: #151515 !important;
     color: white !important;
+    border: 1px solid #e50920 !important;
+}
+
+.card {
+    background: #151515 !important;
     border: 1px solid #333 !important;
 }
 
-footer {
+.store, footer {
     background: #050505 !important;
-    color: #aaa !important;
 }
 
 a:hover {
