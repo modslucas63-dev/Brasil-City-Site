@@ -201,6 +201,28 @@ a:hover {
 }
 </style>
 
+
+<style id="server-section-style">
+.server-section {
+    background:#050505;
+    color:white;
+    text-align:center;
+    padding:65px 20px;
+}
+.server-card {
+    max-width:480px;
+    margin:25px auto;
+    padding:30px 20px;
+    background:#151515;
+    border:1px solid #e50920;
+    border-radius:14px;
+}
+.server-card h3 {color:#e50920;}
+.server-card strong {font-size:20px;color:white;}
+.server-status {color:#aaa;font-size:12px;}
+.server-card button {cursor:pointer;margin-top:15px;}
+</style>
+
 </head>
 <body>
 
@@ -221,7 +243,7 @@ a:hover {
 <h1>SUA HISTÓRIA.<br><span>SUA CIDADE.</span></h1>
 <p>Prepare-se para viver uma nova experiência de Roleplay. Entre na cidade, construa sua história e faça parte do Brasil City.</p>
 <div class="actions">
-<a class="btn primary" href="https://github.com/modslucas63-dev/Brasil-City-Site/releases/latest">BAIXAR APK</a>
+<a class="btn primary" href="https://github.com/modslucas63-dev/Brasil-City-Updates/releases/download/site-download-v1.0.0/BrasilCity-1.apk">BAIXAR APK</a>
 <a class="btn secondary" href="#sobre">CONHECER O SERVIDOR</a>
 </div>
 </div>
@@ -243,6 +265,21 @@ a:hover {
 <h3>ATUALIZAÇÕES</h3>
 <p>Acompanhe as novidades e futuras atualizações do servidor.</p>
 </div>
+</div>
+</section>
+
+
+<section id="servidor" class="server-section">
+<h2>ENTRE NA CIDADE</h2>
+<p class="subtitle">Conecte-se ao Brasil City Roleplay.</p>
+<div class="server-card">
+<h3>BRASIL CITY ROLEPLAY</h3>
+<p>IP: <strong>190.102.40.7</strong></p>
+<p>PORTA: <strong>7828</strong></p>
+<p class="server-status">ENDEREÇO DO SERVIDOR</p>
+<button class="btn primary" onclick="navigator.clipboard.writeText('190.102.40.7:7828').then(()=>this.textContent='ENDEREÇO COPIADO!')">
+COPIAR IP E PORTA
+</button>
 </div>
 </section>
 
